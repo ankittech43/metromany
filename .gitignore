@@ -1,0 +1,35 @@
+# Dependencies and build output
+node_modules/
+**/node_modules/
+.expo/
+.expo-shared/
+**/.expo-export-check/
+mobile-git-backup/
+dist/
+build/
+coverage/
+*.hbc
+
+# Local configuration and secrets
+backend/.env
+frontend/.env
+mobile/.env
+**/.env.local
+**/.env.*.local
+!.env.example
+
+# Runtime logs and local databases
+*.log
+*.sqlite
+*.sqlite3
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary generated files
+tmp/
+temp/
+uploads/

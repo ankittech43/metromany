@@ -1,0 +1,6 @@
+{
+  "name": "metromany-backend",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "bun --watch src/server.ts", "start": "bun src/server.ts", "seed": "bun database/seed.ts" }
+}
